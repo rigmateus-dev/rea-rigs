@@ -1,6 +1,6 @@
 {
-  "version": "6.8.0",
+  "version": "7.0.0",
   "image": "ghcr.io/rigmateus-dev/rea-rigs",
-  "digest": "sha256:7cb2c00994247ac7a3f799edc36c7689c725d75d76ee1e99b792b02816d1ac53",
-  "date": "2026-11-03"
+  "digest": "sha256:46546f481b5951a9f4a7d9ef7e3773082f3e3a5057fdacede9adb1cc5de7ad9f",
+  "date": "2026-12-07"
 }
